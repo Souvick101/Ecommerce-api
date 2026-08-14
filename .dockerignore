@@ -1,0 +1,14 @@
+.git
+.gitignore
+.idea
+.vscode
+*.iml
+target
+build
+.mvn
+mvnw
+mvnw.cmd
+Dockerfile
+docker-compose.yml
+README.md
+AWS_DEPLOYMENT.md
